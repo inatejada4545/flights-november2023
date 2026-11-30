@@ -1,0 +1,138 @@
+airport,most_frequent_reason,num_cancellations
+"Adak Island, AK: Adak",Weather,1
+"Adak Island, AK: Adak",Carrier,1
+"Albany, NY: Albany International",Carrier,1
+"Albuquerque, NM: Albuquerque International Sunport",Carrier,1
+"Allentown/Bethlehem/Easton, PA: Lehigh Valley International",Weather,1
+"Anchorage, AK: Ted Stevens Anchorage International",Weather,13
+"Appleton, WI: Appleton International",Weather,3
+"Asheville, NC: Asheville Regional",Weather,1
+"Aspen, CO: Aspen Pitkin County Sardy Field",Weather,11
+"Atlanta, GA: Hartsfield-Jackson Atlanta International",Carrier,10
+"Atlantic City, NJ: Atlantic City International",Carrier,2
+"Austin, TX: Austin - Bergstrom International",Carrier,8
+"Baltimore, MD: Baltimore/Washington International Thurgood Marshall",Carrier,7
+"Barrow, AK: Wiley Post/Will Rogers Memorial",Weather,2
+"Beaumont/Port Arthur, TX: Jack Brooks Regional",Weather,14
+"Bellingham, WA: Bellingham International",Weather,3
+"Bemidji, MN: Bemidji Regional",Weather,1
+"Bend/Redmond, OR: Roberts Field",Weather,1
+"Bethel, AK: Bethel Airport",Weather,3
+"Boise, ID: Boise Air Terminal",Weather,2
+"Boise, ID: Boise Air Terminal",Carrier,2
+"Boston, MA: Logan International",Carrier,11
+"Bozeman, MT: Bozeman Yellowstone International",Carrier,1
+"Brownsville, TX: Brownsville South Padre Island International",Carrier,12
+"Buffalo, NY: Buffalo Niagara International",Carrier,2
+"Burbank, CA: Bob Hope",Carrier,9
+"CONCORD, NC: Concord Padgett Regional",Weather,1
+"Charleston, SC: Charleston AFB/International",Weather,1
+"Charlotte Amalie, VI: Cyril E King",Carrier,1
+"Charlotte, NC: Charlotte Douglas International",Weather,4
+"Chattanooga, TN: Lovell Field","National Air System",1
+"Chicago, IL: Chicago Midway International",Carrier,6
+"Chicago, IL: Chicago O'Hare International",Carrier,16
+"Cincinnati, OH: Cincinnati/Northern Kentucky International",Carrier,5
+"Cleveland, OH: Cleveland-Hopkins International",Carrier,2
+"Columbia, SC: Columbia Metropolitan",Weather,1
+"Columbus, OH: John Glenn Columbus International",Carrier,4
+"Cordova, AK: Merle K Mudhole Smith",Weather,1
+"Dallas, TX: Dallas Love Field",Carrier,11
+"Dallas/Fort Worth, TX: Dallas/Fort Worth International",Weather,19
+"Dallas/Fort Worth, TX: Dallas/Fort Worth International",Carrier,19
+"Dayton, OH: James M Cox/Dayton International",Weather,1
+"Deadhorse, AK: Deadhorse Airport",Weather,3
+"Denver, CO: Denver International",Carrier,17
+"Detroit, MI: Detroit Metro Wayne County",Carrier,2
+"El Paso, TX: El Paso International",Carrier,1
+"Eugene, OR: Mahlon Sweet Field",Weather,1
+"Eugene, OR: Mahlon Sweet Field",Carrier,1
+"Fairbanks, AK: Fairbanks International",Weather,3
+"Fort Lauderdale, FL: Fort Lauderdale-Hollywood International",Carrier,8
+"Fort Myers, FL: Southwest Florida International",Carrier,6
+"Fresno, CA: Fresno Yosemite International",Weather,2
+"Garden City, KS: Garden City Regional",Weather,1
+"Greensboro/High Point, NC: Piedmont Triad International",Weather,1
+"Gunnison, CO: Gunnison-Crested Butte Regional",Weather,1
+"Hancock/Houghton, MI: Houghton County Memorial",Weather,2
+"Hartford, CT: Bradley International",Carrier,3
+"Hilo, HI: Hilo International",Carrier,5
+"Honolulu, HI: Daniel K Inouye International",Carrier,30
+"Houston, TX: George Bush Intercontinental/Houston",Carrier,4
+"Houston, TX: William P Hobby",Carrier,2
+"Indianapolis, IN: Indianapolis International",Carrier,4
+"Islip, NY: Long Island MacArthur",Carrier,1
+"Jacksonville, FL: Jacksonville International",Carrier,1
+"Jacksonville/Camp Lejeune, NC: Albert J Ellis",Weather,1
+"Juneau, AK: Juneau International",Weather,14
+"Kahului, HI: Kahului Airport",Carrier,12
+"Kansas City, MO: Kansas City International",Carrier,2
+"Ketchikan, AK: Ketchikan International",Weather,6
+"Knoxville, TN: McGhee Tyson",Carrier,1
+"Kona, HI: Ellison Onizuka Kona International at Keahole",Carrier,7
+"Kotzebue, AK: Ralph Wien Memorial",Weather,1
+"Las Vegas, NV: McCarran International",Carrier,37
+"Lexington, KY: Blue Grass",Weather,1
+"Lihue, HI: Lihue Airport",Carrier,11
+"Long Beach, CA: Long Beach Airport",Carrier,4
+"Los Angeles, CA: Los Angeles International",Carrier,18
+"Louisville, KY: Louisville Muhammad Ali International",Carrier,2
+"Lubbock, TX: Lubbock Preston Smith International",Carrier,1
+"Medford, OR: Rogue Valley International - Medford",Weather,1
+"Memphis, TN: Memphis International",Carrier,1
+"Miami, FL: Miami International",Carrier,2
+"Midland/Odessa, TX: Midland International Air and Space Port",Carrier,2
+"Milwaukee, WI: General Mitchell International","National Air System",1
+"Minneapolis, MN: Minneapolis-St Paul International",Weather,3
+"Montgomery, AL: Montgomery Regional",Weather,1
+"Montrose/Delta, CO: Montrose Regional",Weather,1
+"Myrtle Beach, SC: Myrtle Beach International",Carrier,3
+"Nashville, TN: Nashville International",Carrier,4
+"New Orleans, LA: Louis Armstrong New Orleans International",Carrier,4
+"New York, NY: John F. Kennedy International",Carrier,4
+"New York, NY: LaGuardia",Carrier,10
+"Newark, NJ: Newark Liberty International",Carrier,8
+"Nome, AK: Nome Airport",Weather,1
+"Norfolk, VA: Norfolk International",Carrier,1
+"North Bend/Coos Bay, OR: Southwest Oregon Regional","National Air System",1
+"Oakland, CA: Metropolitan Oakland International",Carrier,20
+"Ontario, CA: Ontario International",Carrier,1
+"Orlando, FL: Orlando International",Carrier,22
+"Pasco/Kennewick/Richland, WA: Tri Cities",Weather,1
+"Pensacola, FL: Pensacola International",Weather,1
+"Pensacola, FL: Pensacola International",Carrier,1
+"Petersburg, AK: Petersburg James A Johnson",Weather,2
+"Philadelphia, PA: Philadelphia International",Carrier,6
+"Phoenix, AZ: Phoenix Sky Harbor International",Carrier,7
+"Pittsburgh, PA: Pittsburgh International",Carrier,5
+"Portland, OR: Portland International",Carrier,4
+"Providence, RI: Theodore Francis Green State",Weather,1
+"Raleigh/Durham, NC: Raleigh-Durham International",Carrier,4
+"Redding, CA: Redding Municipal",Weather,1
+"Reno, NV: Reno/Tahoe International",Carrier,4
+"Richmond, VA: Richmond International","National Air System",1
+"Sacramento, CA: Sacramento International",Carrier,6
+"Salt Lake City, UT: Salt Lake City International",Carrier,5
+"San Antonio, TX: San Antonio International",Carrier,2
+"San Diego, CA: San Diego International",Carrier,16
+"San Francisco, CA: San Francisco International",Carrier,7
+"San Jose, CA: Norman Y. Mineta San Jose International",Carrier,11
+"San Juan, PR: Luis Munoz Marin International",Carrier,3
+"Sanford, FL: Orlando Sanford International",Weather,2
+"Santa Ana, CA: John Wayne Airport-Orange County",Carrier,4
+"Santa Barbara, CA: Santa Barbara Municipal",Carrier,2
+"Seattle, WA: Seattle/Tacoma International",Weather,17
+"Sitka, AK: Sitka Rocky Gutierrez",Weather,1
+"Spokane, WA: Spokane International",Weather,2
+"St. Louis, MO: St Louis Lambert International",Carrier,4
+"Tampa, FL: Tampa International",Carrier,8
+"Trenton, NJ: Trenton Mercer",Weather,1
+"Tucson, AZ: Tucson International",Weather,1
+"Walla Walla, WA: Walla Walla Regional",Weather,3
+"Washington, DC: Ronald Reagan Washington National",Weather,13
+"Washington, DC: Washington Dulles International",Carrier,5
+"West Palm Beach/Palm Beach, FL: Palm Beach International",Carrier,7
+"White Plains, NY: Westchester County",Carrier,2
+"Wichita, KS: Wichita Dwight D Eisenhower National",Weather,6
+"Wilmington, NC: Wilmington International",Weather,1
+"Yakutat, AK: Yakutat Airport",Weather,8
